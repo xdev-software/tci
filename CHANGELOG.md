@@ -1,3 +1,9 @@
+# 4.10.0
+* `db-jdbc-spring-orm-eclipselink`
+  * Use modular EclipseLink dependencies (e.g. `org.eclipse.persistence.jpa`)
+  * Log to SLF4J by default instead of using EclipseLink's default logger that logs to sysout
+* Update dependencies
+
 # 4.9.0
 * `selenium`
   * Selenium 4.50+ is now required
