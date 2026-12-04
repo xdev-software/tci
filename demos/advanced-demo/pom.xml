@@ -15,7 +15,7 @@
 	<packaging>pom</packaging>
 
 	<properties>
-		<org.springframework.boot.version>4.1.2</org.springframework.boot.version>
+		<org.springframework.boot.version>4.2.0</org.springframework.boot.version>
 	</properties>
 
 	<modules>
@@ -56,7 +56,7 @@
 			<dependency>
 				<groupId>org.springdoc</groupId>
 				<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-				<version>3.2.0</version>
+				<version>3.2.1</version>
 			</dependency>
 
 			<!-- Tests -->
