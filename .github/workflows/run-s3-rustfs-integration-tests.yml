@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   s3-rustfs:
-    uses: ./.github/workflows/run-module-integration-tests.yml
+    uses: $/.github/workflows/run-module-integration-tests.yml
     with:
       module: s3-rustfs
     secrets: inherit

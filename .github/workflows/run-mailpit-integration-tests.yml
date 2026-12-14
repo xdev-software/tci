@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   mailpit:
-    uses: ./.github/workflows/run-module-integration-tests.yml
+    uses: $/.github/workflows/run-module-integration-tests.yml
     with:
       module: mailpit
     secrets: inherit
